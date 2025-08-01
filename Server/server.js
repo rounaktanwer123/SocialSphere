@@ -213,7 +213,7 @@ wss.on('connection',(socket,req)=>{
             socket.isAlive=false;
             socket.terminate();
             notifyEveryone();
-        })
+        },10000)
     },30000)
 
     socket.on('pong',()=>{
